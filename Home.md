@@ -25,3 +25,11 @@ On her way home, Lily stops by the grocery store. Without a list, she grabs a fe
 ## Evening
 
 Back home, Lily stares at the random groceries she bought. She flips through a cookbook but doesn’t find anything that matches the ingredients she has on hand. Frustrated, she throws together a basic pasta dish and vows to get more organized someday.
+
+
+# Business Requirement
+
+# Use Cases
+* UC1
+* * FR1
+* * NFR1
