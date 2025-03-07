@@ -31,5 +31,5 @@ Back home, Lily stares at the random groceries she bought. She flips through a c
 
 # Use Cases
 * UC1
- * FR1
- * NFR1
+   * FR1
+   * NFR1
