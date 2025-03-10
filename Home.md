@@ -28,8 +28,34 @@ Back home, Lily stares at the random groceries she bought. She flips through a c
 
 
 # Business Requirement
+Create software to save time meal prepping and keep up with budget for food, to save time and money.
 
 # Use Cases
-* UC1
-   * [FR1: ](https://github.com/georgehyde-dot/CS690-FinalProject/issues)
-   * [NFR1: ](https://github.com/georgehyde-dot/CS690-FinalProject/issues)
+There is one actor in this system, the person planning and cooking meals, Lily.
+* UC1: Track ingredients currently in possession
+   * [FR1: Persistent storage of ingredients and amounts](https://github.com/georgehyde-dot/CS690-FinalProject/issues/1)
+   * [FR2: User can add ingredients and amounts through command line](https://github.com/georgehyde-dot/CS690-FinalProject/issues/2)
+   * [FR3: User can remove ingredients](https://github.com/georgehyde-dot/CS690-FinalProject/issues/3)
+   * [FR4: User can list ingredients](https://github.com/georgehyde-dot/CS690-FinalProject/issues/4)
+   * [FR12: Ingredients can be listed in categories of food](https://github.com/georgehyde-dot/CS690-FinalProject/issues/9)
+   * [NFR1: Ingredients and their amounts are easy to read and understand](https://github.com/georgehyde-dot/CS690-FinalProject/issues/14)
+* UC2: Track recipes, and required ingredients
+   * [FR5: User can list all recipes](https://github.com/georgehyde-dot/CS690-FinalProject/issues/5)
+   * [FR6: User can list ingredients in a recipe](https://github.com/georgehyde-dot/CS690-FinalProject/issues/6)
+   * [FR7: User can add recipes](https://github.com/georgehyde-dot/CS690-FinalProject/issues/7)
+   * [FR13: User can update recipes/add notes](https://github.com/georgehyde-dot/CS690-FinalProject/issues/8)
+   * [NFR2: Ingredients for recipes are clearly seen compared to what the user has in their kitchen](https://github.com/georgehyde-dot/CS690-FinalProject/issues/15)
+* UC3: Update shopping list from required ingredients
+   * [FR8: User can add ingredients and amount to shopping list](https://github.com/georgehyde-dot/CS690-FinalProject/issues/10)
+   * [FR9: User can remove ingredients from shopping list](https://github.com/georgehyde-dot/CS690-FinalProject/issues/11)
+   * [FR10: User can add all ingredients to shopping list for a given recipe](https://github.com/georgehyde-dot/CS690-FinalProject/issues/12)
+   * [FR11: User can remove ingredients](https://github.com/georgehyde-dot/CS690-FinalProject/issues/13)
+   * [FR14: User can check off items as they are purchased, moving them to the ingredients in possession list](https://github.com/georgehyde-dot/CS690-FinalProject/issues/18)
+   * [NFR3: Shopping list clearly shows what has been purchased](https://github.com/georgehyde-dot/CS690-FinalProject/issues/16)
+   * [NFR4: Shopping list is easily reusable week to week](https://github.com/georgehyde-dot/CS690-FinalProject/issues/17)
+
+# Constraints
+* Use .NET 8
+* Use the console as the user interface
+
+
