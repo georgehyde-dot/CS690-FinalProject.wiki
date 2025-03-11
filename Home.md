@@ -28,7 +28,7 @@ Back home, Lily stares at the random groceries she bought. She flips through a c
 
 
 # Business Requirement
-Create software to save time meal prepping and keep up with budget for food, to save time and money.
+Create software to assist in meal prepping and keep track of ingredients in her kitchen, to save time and keep to her plan of eating more home-cooked meals.
 
 # Use Cases
 There is one actor in this system, the person planning and cooking meals, Lily.
