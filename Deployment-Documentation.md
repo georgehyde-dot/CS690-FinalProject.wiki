@@ -8,12 +8,12 @@ This document describes how to download and run the pre-compiled application for
     [https://github.com/georgehyde-dot/CS690-FinalProject/releases/latest](https://github.com/georgehyde-dot/CS690-FinalProject/releases/latest)
     *(This link should take you directly to the newest release).*
 
-2.  Look under the "Assets" section for that release and download the file named `MealPlan.dll` if you have the .NET Runtime. You can also download the complete binary named `MealPlan`, although you may run into issues if you are not on an arm64 processor. 
+2.  Look under the "Assets" section for that release and download the file named `MealPlanner.zip` if you have the .NET Runtime.
 
 
 ## Running the Application
 
-**Prerequisite for .dll file:**
+**Prerequisite for running the app from MealPlanner.zip :**
 
 * You must have the **.NET Runtime** (Version 8 or later recommended) installed on your system. This is different from the SDK needed for development.
     * If you don't have it, download and install the **Runtime** from the official .NET website: [.NET 8.0 Runtime Download](https://dotnet.microsoft.com/download/dotnet/8.0)
@@ -26,7 +26,8 @@ This document describes how to download and run the pre-compiled application for
     * On macOS: Open the `Terminal` application (usually in Applications > Utilities).
     * On Linux: Use your distribution's default terminal emulator.
 
-2.  Use the `cd` (change directory) command to navigate **inside the folder** where you downloaded the `MealPlan.dll` file. After you run the file there will be three json files for storage `pantry-data.json`, `recipes-data.json`, and `shopping-list-data.json` which will persist your storage between sessions.
+2.  Use the `cd` (change directory) command to navigate **inside the folder** where you downloaded the `MealPlanner.zip` file. 
+After you run the file there will be three json files for storage `pantry-data.json`, `recipes-data.json`, and `shopping-list-data.json` which will persist your storage between sessions.
 
     ```bash
     # Example - Replace with the actual path on YOUR computer:
@@ -35,10 +36,12 @@ This document describes how to download and run the pre-compiled application for
     # cd /Users/yourname/Downloads/MealPlan
     ```
 
-3.  Once you are inside the correct directory, run the application using the following command:
+3. Once in the correct directory run `unzip ./MealPlanner.zip` which will extract the files. 
+
+4.  Now you can run the application using the following command:
 
     ```bash
     dotnet MealPlan.dll
     ```
 
-4.  To stop the application, go back to the terminal window where it's running and press `Ctrl + C`.
+4.  To stop the application, go back to the terminal window where it's running and press `Ctrl + C` or navigate down to `Quit` with your arrow keys and press enter/return.
