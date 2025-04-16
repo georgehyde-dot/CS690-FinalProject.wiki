@@ -27,7 +27,6 @@ This document describes how to download and run the pre-compiled application for
     * On Linux: Use your distribution's default terminal emulator.
 
 2.  Use the `cd` (change directory) command to navigate **inside the folder** where you downloaded the `MealPlanner.zip` file. 
-After you run the file there will be three json files for storage `pantry-data.json`, `recipes-data.json`, and `shopping-list-data.json` which will persist your storage between sessions.
 
     ```bash
     # Example - Replace with the actual path on YOUR computer:
@@ -43,5 +42,6 @@ After you run the file there will be three json files for storage `pantry-data.j
     ```bash
     dotnet MealPlan.dll
     ```
+After you run the file there will be three json files for storage `pantry-data.json`, `recipes-data.json`, and `shopping-list-data.json` which will persist your storage between sessions. You can also bring your files over from a previous release and they will be loaded into your new session.
 
-4.  To stop the application, go back to the terminal window where it's running and press `Ctrl + C` or navigate down to `Quit` with your arrow keys and press enter/return.
+4.  To stop the application, go back to the terminal window where it's running and press `Ctrl + C` or navigate down to `Quit` on the Main Menu, with your arrow keys and press enter/return.
