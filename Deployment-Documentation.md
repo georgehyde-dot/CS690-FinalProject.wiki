@@ -40,6 +40,7 @@ This document describes how to download and run the pre-compiled application for
 4.  Now you can run the application using the following command:
 
     ```bash
+    cd ./MealPlan/bin/Release/net8.0
     dotnet MealPlan.dll
     ```
 After you run the file there will be three json files for storage `pantry-data.json`, `recipes-data.json`, and `shopping-list-data.json` which will persist your storage between sessions. You can also bring your files over from a previous release and they will be loaded into your new session.
