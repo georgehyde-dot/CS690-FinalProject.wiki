@@ -1,7 +1,8 @@
 # Current Features
-Start at the Main Menu. Here you will see your past ingredients loaded.
+Start at the Main Menu. Here you will see your past ingredients, recipes, shopping-list and schedule loaded.
+<img width="591" alt="Screenshot 2025-04-23 at 7 11 51 PM" src="https://github.com/user-attachments/assets/5b0fa199-e684-46f2-b2f4-6a621ca3beb6" />
 
-<img width="598" alt="Screenshot 2025-04-23 at 6 07 17 PM" src="https://github.com/user-attachments/assets/7896cf86-7a21-401a-862f-a95d231ce715" />
+
 
 * Pantry Tracking
 * * Here you can add ingredients, measurements, and amounts that you have in your pantry
@@ -26,6 +27,10 @@ Start at the Main Menu. Here you will see your past ingredients loaded.
 
 <img width="432" alt="Screenshot 2025-04-23 at 6 08 21 PM" src="https://github.com/user-attachments/assets/6c30aebc-6030-459a-b629-954e8bb5e917" />
 
+* Schedule Tracking NEW FEATURE!!!
+* * Here you can create a list of recipes to make for a given day.
+* * Select recipes from you recipe-list and quickly look up what you have scheduled to eat today!
+<img width="166" alt="Screenshot 2025-04-23 at 7 15 56 PM" src="https://github.com/user-attachments/assets/619b7f20-3825-462f-9695-69c6c059b6df" />
 
 
 ### All Items are stored between sessions in the .json files created locally.
